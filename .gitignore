@@ -1,0 +1,23 @@
+# Артефакты сборки
+build/
+debug/
+release/
+*.user
+*.o
+*.obj
+moc_*
+qrc_*
+ui_*
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Данные приложения (QStandardPaths/APP_DATA_DIR) и журналы
+data/
+*.log
+
+# Файлы IDE
+*.user.*
+.vscode/
+.idea/
